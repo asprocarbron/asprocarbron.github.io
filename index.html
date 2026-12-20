@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASPROCARBRON – Crédito de carbono em Rondônia</title>
+<meta name="claude:search" content="Site institucional de uma página de uma associação de produtores rurais de Rondônia voltada a créditos de carbono. Explica como funciona a adesão, as garantias do produtor, quem pode participar, a diretoria e perguntas frequentes, com formulário de pré-cadastro. Visual verde com ilustração de floresta amazônica, estilo landing page.">
+<meta name="description" content="Associação dos Produtores de Crédito de Carbono em Rondônia. Reunimos produtores rurais em projetos de carbono, com o crédito sempre em nome do produtor.">
+<link rel="icon" href="img/emblema.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0c1a12);--ink:light-dark(#12241a,#e7f1ea);--soft:light-dark(#4a5f52,#a9c2b1);
+ --g:#1b6e3c;--g2:light-dark(#e9f4ec,#13281b);--deep:#0f4a28;--acc:#f2b52e;--line:light-dark(#d5e5da,#24402e);--card:light-dark(#ffffff,#112417)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,Segoe UI,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Montserrat,Arial,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:19px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:62ch}
+
+/* topo */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Montserrat,Arial,sans-serif;color:var(--g)}
+.brand img{width:40px;height:40px}
+nav{margin-left:auto;display:flex;gap:22px;font-weight:500}
+nav a{text-decoration:none;color:var(--ink)}
+nav a:hover{color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--acc);color:#1b1404;font:700 16px Montserrat,Arial,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto;min-height:42px;padding:0 16px;font-size:14px}}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(180deg,#0f4a28 0%,#1b6e3c 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:18px}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#d6efdf;max-width:52ch}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .note{margin-top:18px;font-size:14px;color:#b8dcc4}
+.art{width:100%;height:auto;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px;counter-reset:s}
+.step{position:relative;padding:26px 22px 22px;border-radius:18px;background:var(--g2)}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:#fff;font:800 19px Montserrat,Arial,sans-serif;margin-bottom:14px}
+.step p{color:var(--soft);margin:0}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* garantias */
+.dark{background:var(--deep);color:#fff}
+.dark .lead{color:#cfe8d8}
+.gar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:34px;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.12)}
+.gar div{background:var(--deep);padding:26px 24px}
+.gar svg{width:34px;height:34px;margin-bottom:12px}
+.gar p{color:#cfe8d8;margin:0}
+@media(max-width:900px){.gar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gar{grid-template-columns:minmax(0,1fr)}}
+
+/* quem pode */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.list{list-style:none;padding:0;margin:18px 0 0}
+.list li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.list li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.list.no li::before{background:#b23b2a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7L7 17' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.box{padding:28px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
+
+/* diretoria */
+.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:30px}
+.person{padding:22px 16px;border-radius:18px;background:var(--g2);text-align:center}
+.av{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:#fff;font:800 22px Montserrat,Arial,sans-serif}
+.person h3{font-size:15px}
+.person p{margin:0;color:var(--soft);font-size:14px}
+@media(max-width:1000px){.team{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;font:700 17px Montserrat,Arial,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font-size:26px;color:var(--g);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--soft);max-width:75ch}
+
+/* form */
+.formband{background:var(--g2)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,system-ui,sans-serif;padding:12px 14px;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+.full{grid-column:1/-1}
+.ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.ck input{width:22px;min-height:22px;height:22px;flex:none;margin-top:1px}
+@media(max-width:620px){form{grid-template-columns:minmax(0,1fr)}}
+#ok{display:none;padding:22px;border-radius:16px;background:var(--card);border:2px solid var(--g)}
+#ok pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;margin:10px 0 0;color:var(--soft)}
+
+footer{background:#0a2616;color:#cfe8d8;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:30px}
+footer h3{color:#fff;font-size:16px}
+footer .brand{color:#fff}
+footer small{display:block;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);color:#8fb59c}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a class="brand" href="#topo"><img src="img/emblema.png" alt="">ASPROCARBRON</a>
+  <nav>
+   <a href="#como">Como funciona</a>
+   <a href="#garantias">Garantias</a>
+   <a href="#quem">Quem pode</a>
+   <a href="#diretoria">Diretoria</a>
+   <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <a class="btn" href="#cadastro">Quero participar</a>
+ </div>
+</header>
+
+<section class="hero band" id="topo">
+ <div class="wrap">
+  <div>
+   <h1>Sua floresta em pé pode virar renda.</h1>
+   <p>A ASPROCARBRON reúne produtores rurais de Rondônia em projetos de crédito de carbono. Cuidamos do caminho técnico, da certificação e da venda. O crédito continua sempre em seu nome.</p>
+   <div class="acts">
+    <a class="btn" href="#cadastro">Fazer pré-cadastro</a>
+    <a class="btn ghost" href="#como">Entender como funciona</a>
+   </div>
+   <p class="note">Associação sem fins lucrativos, com sede em Porto Velho e atuação em todo o Estado.</p>
+  </div>
+  <svg class="art" viewBox="0 0 600 460" role="img" aria-label="Ilustração de floresta amazônica com rio e sol nascendo">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#fff1cf"/></linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7cc6d6"/><stop offset="1" stop-color="#3f97b0"/></linearGradient>
+   </defs>
+   <rect width="600" height="460" fill="url(#sky)"/>
+   <circle cx="430" cy="150" r="62" fill="#ffb43a"/>
+   <circle cx="430" cy="150" r="88" fill="#ffb43a" opacity=".18"/>
+   <path d="M0 230 C90 190 170 205 250 185 S420 170 600 200 V460 H0Z" fill="#a7cf9c"/>
+   <path d="M0 262 C120 225 220 250 330 228 S500 220 600 240 V460 H0Z" fill="#6fae6a"/>
+   <g fill="#4e9a52">
+    <circle cx="40" cy="250" r="34"/><circle cx="95" cy="240" r="40"/><circle cx="160" cy="252" r="34"/><circle cx="520" cy="236" r="38"/><circle cx="575" cy="248" r="34"/>
+   </g>
+   <path d="M0 300 C140 268 260 300 380 280 S540 270 600 286 V460 H0Z" fill="#2f7d43"/>
+   <path d="M250 460 C280 400 330 360 420 330 S560 300 600 300 V350 C540 352 470 372 430 400 S360 450 350 460Z" fill="url(#river)"/>
+   <g>
+    <g transform="translate(70 300)"><rect x="-6" y="0" width="12" height="70" fill="#5b3a24"/><circle cx="0" cy="-10" r="46" fill="#1f6b37"/><circle cx="-18" cy="-22" r="26" fill="#2c8a47"/><path d="M-46 -6 A46 46 0 0 0 46 -6 A46 30 0 0 1 -46 -6Z" fill="#175a2d"/></g>
+    <g transform="translate(170 320)"><rect x="-5" y="0" width="10" height="60" fill="#5b3a24"/><circle cx="0" cy="-8" r="38" fill="#227640"/><circle cx="-14" cy="-20" r="20" fill="#34964f"/></g>
+    <g transform="translate(250 345)"><rect x="-4" y="0" width="8" height="40" fill="#5b3a24"/><circle cx="0" cy="-6" r="28" fill="#1f6b37"/><circle cx="-10" cy="-14" r="14" fill="#34964f"/></g>
+    <g transform="translate(530 340)"><rect x="-5" y="0" width="10" height="50" fill="#5b3a24"/><circle cx="0" cy="-8" r="34" fill="#227640"/><circle cx="-12" cy="-18" r="18" fill="#34964f"/></g>
+   </g>
+   <path d="M0 400 C120 380 200 410 270 430 L250 460 H0Z" fill="#185c2e"/>
+   <g fill="none" stroke="#0f4a28" stroke-width="3" stroke-linecap="round"><path d="M300 90 q10 -10 20 0 q10 -10 20 0"/><path d="M350 60 q8 -8 16 0 q8 -8 16 0"/></g>
+  </svg>
+ </div>
+</section>
+
+<section class="band" id="como">
+ <div class="wrap">
+  <h2>Como funciona</h2>
+  <p class="lead">Do primeiro contato até o dinheiro na sua conta, em quatro etapas. Você decide em cada uma delas.</p>
+  <div class="steps" id="steps"></div>
+ </div>
+</section>
+
+<section class="band dark" id="garantias">
+ <div class="wrap">
+  <h2>As garantias do produtor estão no nosso estatuto</h2>
+  <p class="lead">Não são promessas de venda. São regras que a associação é obrigada a cumprir, registradas em cartório.</p>
+  <div class="gar" id="gar"></div>
+ </div>
+</section>
+
+<section class="band" id="quem">
+ <div class="wrap two">
+  <div>
+   <h2>Quem pode participar</h2>
+   <p class="lead">Proprietários, possuidores e detentores de direitos sobre imóvel rural em qualquer município de Rondônia, pessoa física ou empresa.</p>
+   <ul class="list" id="sim"></ul>
+  </div>
+  <div class="box">
+   <h3>Áreas que não entram em projeto</h3>
+   <p style="color:var(--soft)">Por lei e para proteger os próprios associados, a associação não inclui em projetos:</p>
+   <ul class="list no" id="nao"></ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="diretoria" style="background:var(--g2)">
+ <div class="wrap">
+  <h2>Diretoria</h2>
+  <p class="lead">Mandato de quatro anos, eleita pelos associados. As contas são aprovadas pela Assembleia Geral, e qualquer contrato com empresa ligada a um diretor passa pela Assembleia, sem o voto do interessado.</p>
+  <div class="team" id="team"></div>
+ </div>
+</section>
+
+<section class="band" id="duvidas">
+ <div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <div id="faq" style="margin-top:20px"></div>
+ </div>
+</section>
+
+<section class="band formband" id="cadastro">
+ <div class="wrap two">
+  <div>
+   <h2>Faça seu pré-cadastro</h2>
+   <p class="lead">Sem custo e sem compromisso. Com esses dados, nossa equipe faz uma primeira análise do seu imóvel e entra em contato para explicar os próximos passos.</p>
+   <ul class="list">
+    <li>Tenha em mãos o número do CAR do imóvel, se houver.</li>
+    <li>A adesão definitiva é feita depois, com a ficha de associado e os documentos.</li>
+    <li>Seus dados são usados só para esse contato, conforme a LGPD.</li>
+   </ul>
+  </div>
+  <div>
+   <form id="f" novalidate>
+    <label class="full">Nome completo<input id="nome" name="nome" required autocomplete="name"></label>
+    <label>WhatsApp<input id="fone" name="fone" type="tel" required autocomplete="tel" placeholder="(69) 9 0000-0000"></label>
+    <label>Município do imóvel<select id="mun" name="mun" required></select></label>
+    <label>Área total aproximada (hectares)<input id="area" name="area" inputmode="decimal"></label>
+    <label>Número do CAR (se tiver)<input id="car" name="car" placeholder="RO-0000000-..."></label>
+    <label class="full">Situação do imóvel<select id="sit" name="sit">
+     <option>Proprietário com escritura/matrícula</option><option>Posse com documento</option><option>Arrendatário</option><option>Não sei informar</option></select></label>
+    <label class="full">Conte um pouco sobre a área (mata, pasto, reserva legal…)<textarea id="obs" name="obs"></textarea></label>
+    <label class="ck full"><input type="checkbox" id="lgpd" required>Autorizo a ASPROCARBRON a usar estes dados para entrar em contato comigo sobre a associação.</label>
+    <div class="full"><button class="btn" type="submit" id="enviar">Enviar pré-cadastro</button></div>
+   </form>
+   <div id="ok" role="status" aria-live="polite">
+    <h3>Pré-cadastro recebido. Obrigado!</h3>
+    <p id="okmsg" style="margin:0;color:var(--soft)"></p>
+    <pre id="resumo"></pre>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div>
+   <a class="brand" href="#topo"><img src="img/emblema.png" alt="">ASPROCARBRON</a>
+   <p style="margin-top:12px">Associação dos Produtores de Crédito de Carbono em Rondônia. Associação civil sem fins lucrativos.</p>
+  </div>
+  <div>
+   <h3>Sede</h3>
+   <p>Estrada Santo Antônio, 4037, Bloco Q, Apto 203<br>Triângulo – Porto Velho/RO<br>CEP 76805-696</p>
+  </div>
+  <div>
+   <h3>Contato</h3>
+   <p id="contato">WhatsApp e e-mail em breve.</p>
+   <p>CNPJ em registro.</p>
+  </div>
+ </div>
+ <div class="wrap"><small class="full" style="grid-column:1/-1">© 2026 ASPROCARBRON. Crédito de carbono depende de certificação e das condições de mercado: não há garantia de emissão, venda ou preço.</small></div>
+</footer>
+
+<script>
+{
+// ---- configuração: preencha quando houver
+const WHATSAPP = "556993106592"; // provisório: WhatsApp do Presidente – (69) 9310-6592
+const EMAIL = "asprocarbron@gmail.com";
+
+const steps = [
+ ["Pré-cadastro", "Você preenche o formulário ou fala com a gente no WhatsApp. Sem custo."],
+ ["Diagnóstico do imóvel", "Analisamos CAR, documentos e imagens de satélite para ver se a área pode entrar em projeto."],
+ ["Entrada no projeto", "Se for viável, você recebe uma ficha com prazos, custos, riscos e percentuais. Só entra se assinar o contrato."],
+ ["Certificação e venda", "O projeto é certificado, os créditos são emitidos e vendidos. O dinheiro vai para conta separada e é repassado a você."]
+];
+const ic = {
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l3 3 5-6"/></svg>',
+ hand:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg>',
+ bank:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
+ shield:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>',
+ eye:'<svg viewBox="0 0 24 24" fill="none" stroke="#f2b52e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>'
+};
+const gar = [
+ ["doc","O crédito é seu","Os créditos gerados no seu imóvel continuam em seu nome. A associação atua como sua representante, não como compradora."],
+ ["hand","Você decide","Seu imóvel só entra em projeto com o seu consentimento, depois de conhecer prazos, custos, riscos e percentuais."],
+ ["bank","Dinheiro em conta separada","Os valores da venda ficam em conta própria de cada projeto, fora do caixa da associação."],
+ ["clock","Repasse em até 30 dias","Recebido o pagamento do comprador, sua parte é repassada em até 30 dias, com prestação de contas individual."],
+ ["shield","Nenhum desconto escondido","Nada é descontado da sua parte sem autorização escrita no seu contrato. Nesta fase, não há custo para entrar."],
+ ["eye","Transparência","Relatório anual por projeto, com área, créditos emitidos e vendidos, preço, valores recebidos e repassados."]
+];
+const sim = ["Proprietário com matrícula ou escritura","Possuidor com documento de posse","Agricultor familiar, com condições diferenciadas","Pessoa física ou empresa rural","Imóvel com mata nativa, reserva legal ou área a recuperar"];
+const nao = ["Unidade de conservação pública, terra indígena ou território quilombola","Terra pública não destinada ou da União sem autorização","Área com embargo ambiental em vigor","Área já incluída em outro projeto de carbono"];
+const team = [
+ ["Alecsander Gomes Rodrigues","Presidente"],["Alex Nascimento de Oliveira","Vice-Presidente"],["Erlane Pacheco de Freitas","1ª Secretária"],
+ ["Arthur Reginaldo Farias de Araujo","2º Secretário"],["Roger Macson da Costa Magno","Tesoureiro"]
+];
+const faq = [
+ ["Preciso pagar para entrar na associação?","Não. Nesta fase inicial não há taxa de adesão nem mensalidade. Qualquer cobrança futura depende de decisão da Assembleia Geral dos associados."],
+ ["Quanto vou receber?","Não é possível prometer valores. A quantidade de créditos depende do tamanho e do tipo da área e da metodologia aprovada, e o preço depende do mercado. Antes de entrar no projeto, você recebe uma estimativa por escrito, sem garantia."],
+ ["Quanto tempo demora?","A certificação de um projeto de carbono costuma levar de um a dois anos, entre estudos, validação e registro. Projetos em grupo dividem custos e ganham escala."],
+ ["Posso continuar produzindo na minha propriedade?","Sim. Só a área incluída no projeto precisa ser mantida conforme o contrato, pelo período de permanência. O restante do imóvel segue com o uso normal, dentro da lei."],
+ ["O que é crédito de carbono?","É um certificado que comprova que uma tonelada de gás carbônico deixou de ir para a atmosfera ou foi retirada dela, por exemplo pela floresta em pé ou pela recuperação de áreas. Empresas compram esses créditos para compensar suas emissões."],
+ ["E se eu vender o imóvel?","Você avisa a associação, e o comprador assume o contrato do projeto. Isso protege o projeto e os demais produtores do grupo."],
+ ["Meus dados ficam seguros?","Usamos seus dados só para o cadastro e o contato. O compartilhamento com certificadoras e compradores só acontece se você assinar o contrato de projeto, conforme a LGPD."]
+];
+const mun = ["Alta Floresta D'Oeste","Alto Alegre dos Parecis","Alto Paraíso","Alvorada D'Oeste","Ariquemes","Buritis","Cabixi","Cacaulândia","Cacoal","Campo Novo de Rondônia","Candeias do Jamari","Castanheiras","Cerejeiras","Chupinguaia","Colorado do Oeste","Corumbiara","Costa Marques","Cujubim","Espigão D'Oeste","Governador Jorge Teixeira","Guajará-Mirim","Itapuã do Oeste","Jaru","Ji-Paraná","Machadinho D'Oeste","Ministro Andreazza","Mirante da Serra","Monte Negro","Nova Brasilândia D'Oeste","Nova Mamoré","Nova União","Novo Horizonte do Oeste","Ouro Preto do Oeste","Parecis","Pimenta Bueno","Pimenteiras do Oeste","Porto Velho","Presidente Médici","Primavera de Rondônia","Rio Crespo","Rolim de Moura","Santa Luzia D'Oeste","São Felipe D'Oeste","São Francisco do Guaporé","São Miguel do Guaporé","Seringueiras","Teixeirópolis","Theobroma","Urupá","Vale do Anari","Vale do Paraíso","Vilhena"];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("#steps").innerHTML = steps.map((s,i)=>`<div class="step"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("#gar").innerHTML = gar.map(g=>`<div>${ic[g[0]]}<h3>${g[1]}</h3><p>${g[2]}</p></div>`).join("");
+$("#sim").innerHTML = sim.map(t=>`<li>${t}</li>`).join("");
+$("#nao").innerHTML = nao.map(t=>`<li>${t}</li>`).join("");
+$("#team").innerHTML = team.map(([n,c])=>{const p=n.split(" ");return `<div class="person"><div class="av">${p[0][0]}${p[p.length-1][0]}</div><h3>${n}</h3><p>${c}</p></div>`}).join("");
+$("#faq").innerHTML = faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+$("#mun").innerHTML = '<option value="">Selecione</option>' + mun.map(m=>`<option>${m}</option>`).join("");
+
+const cont = [];
+if (WHATSAPP) cont.push(`<a href="https://wa.me/${WHATSAPP}">WhatsApp (69) 9310-6592</a>`);
+if (EMAIL) cont.push(`<a href="mailto:${EMAIL}">${EMAIL}</a>`);
+if (cont.length) $("#contato").innerHTML = cont.join(" · ");
+
+$("#f").addEventListener("submit", e => {
+ e.preventDefault();
+ const f = e.target;
+ if (!f.reportValidity()) return;
+ const v = id => $("#"+id).value.trim();
+ const txt = `Pré-cadastro ASPROCARBRON\nNome: ${v("nome")}\nWhatsApp: ${v("fone")}\nMunicípio: ${v("mun")}\nÁrea (ha): ${v("area")||"-"}\nCAR: ${v("car")||"-"}\nSituação: ${v("sit")}\nObservações: ${v("obs")||"-"}`;
+ f.style.display = "none"; $("#ok").style.display = "block";
+ if (WHATSAPP) {
+  $("#okmsg").textContent = "Vamos abrir o WhatsApp com seus dados já preenchidos. É só tocar em enviar.";
+  window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(txt)}`, "_blank", "noopener");
+ } else {
+  $("#okmsg").textContent = "Nosso canal de atendimento está sendo configurado. Guarde o resumo abaixo; entraremos em contato.";
+ }
+ $("#resumo").textContent = txt;
+});
+}
+</script>
+</body>
+</html>
